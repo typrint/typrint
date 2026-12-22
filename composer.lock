@@ -86,16 +86,16 @@
         },
         {
             "name": "gettext/gettext",
-            "version": "v5.7.4",
+            "version": "v5.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-gettext/Gettext.git",
-                "reference": "543d1a4f1000400e121c54b3d23142388ac4e6f3"
+                "reference": "f38d7e160a53dd04525d85c919e0f89cf0244a41"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-gettext/Gettext/zipball/543d1a4f1000400e121c54b3d23142388ac4e6f3",
-                "reference": "543d1a4f1000400e121c54b3d23142388ac4e6f3",
+                "url": "https://api.github.com/repos/php-gettext/Gettext/zipball/f38d7e160a53dd04525d85c919e0f89cf0244a41",
+                "reference": "f38d7e160a53dd04525d85c919e0f89cf0244a41",
                 "shasum": ""
             },
             "require": {
@@ -142,7 +142,7 @@
             "support": {
                 "email": "oom@oscarotero.com",
                 "issues": "https://github.com/php-gettext/Gettext/issues",
-                "source": "https://github.com/php-gettext/Gettext/tree/v5.7.4"
+                "source": "https://github.com/php-gettext/Gettext/tree/v5.8.0"
             },
             "funding": [
                 {
@@ -158,8 +158,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-20T19:26:10+00:00",
-            "published-time": "2026-11-20T19:27:38+00:00"
+            "time": "2026-12-21T18:38:10+00:00",
+            "published-time": "2026-12-21T18:38:55+00:00"
         },
         {
             "name": "gettext/languages",
